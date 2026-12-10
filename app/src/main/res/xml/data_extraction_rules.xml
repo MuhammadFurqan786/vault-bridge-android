@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The vault's ciphertext is useless without the device-bound Keystore key, so keep it out of backups and transfers. -->
+<data-extraction-rules>
+    <cloud-backup>
+        <exclude domain="sharedpref" path="vault_store.xml" />
+    </cloud-backup>
+    <device-transfer>
+        <exclude domain="sharedpref" path="vault_store.xml" />
+    </device-transfer>
+</data-extraction-rules>
